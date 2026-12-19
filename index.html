@@ -67,6 +67,8 @@
   @media(max-width:820px){.project{grid-template-columns:1fr;gap:24px}.project.flip .shot{order:0}}
   .shot{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:0 14px 34px rgba(20,35,43,.10);background:#fff}
   .shot img{display:block;width:100%;height:auto}
+  .shot-portrait{display:flex;align-items:center;justify-content:center;padding:26px}
+  .shot-portrait img{width:auto;max-width:100%;max-height:480px}
   .tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);background:#e6f2f2;padding:4px 12px;border-radius:999px;margin-bottom:12px}
   .project h3{font-size:1.45rem;font-weight:800;letter-spacing:-.02em;margin-bottom:8px}
   .project h3 .ar{font-size:1.05rem;color:var(--muted);font-weight:700}
@@ -189,14 +191,17 @@
       </div>
     </div>
 
-    <div class="project-full">
-      <span class="tag">AI assistant · Invite-only, in testing</span>
-      <h3>Wannes <span class="ar">· ونّس</span></h3>
-      <p>A bilingual AI assistant, Arabic and English, on the web and on Telegram: it talks with you in Egyptian colloquial Arabic or in English, and works with you rather than only answering. Ask it to summarise a file, set a reminder, or draft a reply. Still in testing, so access is by invitation while it's being built out.</p>
-      <ul class="stack">
-        <li>Web app</li><li>Telegram bot</li><li>Egyptian colloquial + English</li><li>Conversational UI</li>
-      </ul>
-      <a class="plink" href="https://wannis.pages.dev" target="_blank" rel="noopener">Visit wannis.pages.dev</a>
+    <div class="project">
+      <div class="shot shot-portrait"><img src="assets/wannes.png" alt="Wannes — the assistant's character, waving" loading="lazy"></div>
+      <div>
+        <span class="tag">AI assistant · Invite-only, in testing</span>
+        <h3>Wannes <span class="ar">· ونّس</span></h3>
+        <p>A bilingual AI assistant, Arabic and English, on the web and on Telegram: it talks with you in Egyptian colloquial Arabic or in English, and works with you rather than only answering. Ask it to summarise a file, set a reminder, or draft a reply. Still in testing, so access is by invitation while it's being built out.</p>
+        <ul class="stack">
+          <li>Web app</li><li>Telegram bot</li><li>Egyptian colloquial + English</li><li>Conversational UI</li>
+        </ul>
+        <a class="plink" href="https://wannis.pages.dev" target="_blank" rel="noopener">Visit wannis.pages.dev</a>
+      </div>
     </div>
 
     <div class="project-full">
